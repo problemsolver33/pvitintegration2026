@@ -1,0 +1,22 @@
+{
+  "name": "pvit-client",
+  "version": "1.0.0",
+  "description": "Client PVIT / MyPVit réutilisable (paiement mobile Gabon : Airtel/Moov Money, Visa, GIVE_CHANGE)",
+  "main": "pvit.js",
+  "scripts": {
+    "example": "node example-express.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "peerDependencies": {
+    "express": "^4.0.0",
+    "mysql2": "^3.0.0",
+    "dotenv": "^16.0.0"
+  },
+  "peerDependenciesMeta": {
+    "express": { "optional": true },
+    "mysql2": { "optional": true },
+    "dotenv": { "optional": true }
+  }
+}
